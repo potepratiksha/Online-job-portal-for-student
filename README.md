@@ -12,16 +12,16 @@ students can register,create profiles,search jobs,upload resumes and apply for a
 4.samruddhi nanaji bacchav(tester)
 
 ## Tools and technologies
-HTML5
-CSS3
-JavaScript
-Bootstrap 5
-Java Servlet and JSP
-JDBC
-MySQL
-GitHub(repository,projects board,actions)
-Markdown for Documentation
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- Java Servlet and JSP
+- JDBC
+- MySQL
+- GitHub(repository,projects board,actions)
+- Markdown for Documentation
 
 ## Branching Strategy
-main:stable and final code.
-feature/*:individual features merged through pull requests.
+- main:stable and final code.
+- feature/*:individual features merged through pull requests.
