@@ -6,10 +6,10 @@ A web-based application designed to help students find suitable jobs,internship 
 students can register,create profiles,search jobs,upload resumes and apply for available job opportunities.
 
 ## Team Members
-1.Pratiksha ashok pote(product owner)
-2.Bhumika sachin pathade(scrum master)
-3.Aakanksha gautanm bagul(developer)
-4.samruddhi nanaji bacchav(tester)
+1. Pratiksha ashok pote(product owner)
+2. Bhumika sachin pathade(scrum master)
+3. Aakanksha gautanm bagul(developer)
+4. samruddhi nanaji bacchav(tester)
 
 ## Tools and technologies
 - HTML5
